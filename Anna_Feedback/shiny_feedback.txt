@@ -1,0 +1,38 @@
+Total: 6.5 / 7
+
+AI DISCLOSURE
+I used an AI tool (Claude) to help turn my spoken and typed notes into more detailed written feedback. I did not upload your project, your code, or any part of your app into an LLM. The AI only expanded and clarified my own comments so I could return faster and more detailed feedback. The marks and the judgments behind them are mine.
+
+RUBRIC BREAKDOWN
+
+Deployment & Accessibility (1 / 1)
+
+Interactive Plots (2.5 / 2.5)
+
+Filtering & Display Controls (1.5 / 1.5)
+
+Interpretation of Results (0.7 / 1)
+- Interpretations accompany the key outputs and are understandable: 0.3 / 0.6
+Comment: Some of your statements do not follow from each other, and the RQ4 categories are unclear. See comments 3 and 4.
+
+Organization & Usability (0.8 / 1)
+- Plots properly labelled and the app is polished: 0.3 / 0.5
+Comment: The RQ4 options are confusing to use.
+
+
+DETAILED COMMENTS
+
+1. README.md location
+Why did you put your README.md in the Shiny website folder? It is much better to put it in the root directory of the repository, so it appears on the front page of your GitHub repo. The instructions also asked for the public URL to be pasted into the README of the repository.
+
+2. Styling
+You used your own style.css to style the app. In Shiny that is a lot harder to get right than using an established package with built-in themes. A few options would have gotten you a polished look with much less code, such as bslib (bs_theme with a bootswatch theme), shinythemes, shinydashboard, shinyWidgets, thematic and fresh. I did not take marks off for this.
+
+3. RQ1, Study Factors: "Each student's ratings are ordinal, so this is a descriptive ranking rather than proof of a statistically significant difference."
+I do not think these two problems are necessarily linked. The students' ratings are ordinal, but that does not mean what you have is just a descriptive ranking, and it does not mean there is no statistical significance. Please separate these ideas, or say which test you ran and what it shows.
+
+4. RQ4: Access Barriers, "who counts as having limited access"
+The options do not make sense to me. "Never through sometimes (scores 1-4)", "through often (1-5)" and "anything less than always (scores 1-6)" have scores that are not mutually exclusive. I am confused by these categories. If they are meant to be cumulative cutoffs, say so, and label them in a way that makes clear a student can fall into more than one.
+
+5. Bootstrap random seed
+The bootstrap random seed seems to only affect the confidence interval for "transportation difficulties". (There does not seem to be an error in the code, weird.) 
